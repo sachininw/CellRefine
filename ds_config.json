@@ -1,0 +1,21 @@
+{
+    "train_batch_size": "auto",
+    "train_micro_batch_size_per_gpu": "auto",
+    "gradient_accumulation_steps": "auto",
+  
+    "bf16": {
+      "enabled": true
+    },
+  
+    "zero_optimization": {
+      "stage": 2,
+      "reduce_scatter": true,
+      "contiguous_gradients": true,
+      "overlap_comm": true
+    },
+  
+    "gradient_clipping": 1.0,
+  
+    "steps_per_print": 200,
+    "wall_clock_breakdown": false
+  }
